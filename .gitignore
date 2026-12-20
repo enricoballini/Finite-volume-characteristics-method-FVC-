@@ -1,0 +1,13 @@
+# written by install.sh
+external/
+# written by the scripts
+__pycache__/
+*.pyc
+*.npz
+meshes/
+meshes_pp/
+figures/
+**/results/table.tex
+**/results/w1_cache.json
+method/*_table.tex
+*.log
