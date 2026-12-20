@@ -43,7 +43,7 @@ REFERENCE = ("GOD", 2, 0.125)
 # partners (paperlib.Estimates): level 1 with half the step for every run of level 0; level 2
 # for the runs of the table on level 1 only (the sweeps of level 1 would need days)
 PARTNERS = ([(s, 1, f / 2) for s, fs in SWEEP[0].items() for f in fs]
-            + [("FVC", 2, 0.25), ("PPU", 2, 0.5), ("HU-B24", 2, 0.5)])
+            + [("FVC", 2, 0.25), ("PPU", 2, 0.5), ("HU-B24", 2, 0.5), ("GOD", 2, 0.5)])
 # grids with the same Courant number: observed orders and estimated error of the reference
 SEQUENCES = {"FVC": [(0, 1.0), (1, 0.5), (2, 0.25)], "PPU": [(0, 2.0), (1, 1.0), (2, 0.5)],
              "HU-B24": [(0, 2.0), (1, 1.0), (2, 0.5)], "GOD": [(1, 0.25), (2, 0.125)]}

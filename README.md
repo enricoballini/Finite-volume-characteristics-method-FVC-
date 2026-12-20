@@ -56,8 +56,8 @@ Approximate times on one core:
 | 1a, horizontal barrier | `case_1a_horizontal_barrier/` | 2 min |
 | 1b, vertical fracture | `case_1b_vertical_fracture/` | 1 h |
 | 1c, inclined barrier | `case_1c_inclined_barrier/` | 1 h |
-| 2a, fracture network | `case_2a_fracture_network/` | 7 h |
-| 2b, lock exchange | `case_2b_lock_exchange/` | 6 h |
+| 2a, fracture network | `case_2a_fracture_network/` | 9 h |
+| 2b, lock exchange | `case_2b_lock_exchange/` | 8 h |
 | 3, three-dimensional network | `case_3_network_3d/` | 3 h, plus the reference solution |
 
 The reference solution of Case 3 is by far the longest run: about 12 hours with 12 threads and
